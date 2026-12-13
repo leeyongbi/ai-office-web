@@ -13,7 +13,7 @@
 | --- | --- | --- |
 | 1 | `GOOGLE_CLIENT_ID` | Google Cloud → OAuth 웹 클라이언트 ID → 이 저장소 `config.js` **그리고** Render 환경변수 |
 | 2 | `ALLOWED_EMAILS` | Render 환경변수 (로그인 허용 이메일, 쉼표 구분) |
-| 3 | 대시보드 주소 | Google Cloud OAuth 클라이언트의 **승인된 JavaScript 원본** + Render 의 `ALLOWED_ORIGINS` (예: `https://leeyongbi.github.io`) |
+| 3 | 대시보드 주소 | Google Cloud OAuth 클라이언트의 **승인된 JavaScript 원본** + Render 의 `ALLOWED_ORIGINS` (예: `https://<아이디>.github.io`) |
 | 4 | Render 주소 | Render 서비스 주소 → 이 저장소 `config.js` 의 `RELAY_URL`, 그리고 뮤즈/피클의 릴레이 주소 |
 
 `config.js` 는 이렇게 채웁니다 (공개 페이지이므로 공개 값만):
